@@ -551,6 +551,7 @@
 | Phala | [inference.phala.com](https://inference.phala.com/) |
 | Phase Router | [router.phase.xyz](https://router.phase.xyz/) |
 | philia093.qzz.io | [philia093.qzz.io](https://philia093.qzz.io/) |
+| PiCode AI | [picode.ai](https://picode.ai) |
 | picox.ai | [picox.ai](https://picox.ai/) |
 | pigapi.top | [pigapi.top](https://pigapi.top/) |
 | pilaoban.org | [pilaoban.org](https://pilaoban.org/) |
